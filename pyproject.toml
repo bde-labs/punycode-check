@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "punycode-check"
+version = "0.1.0"
+description = "Strict offline RFC 3492 Punycode codec and RFC 5890/5891 A-label, U-label and domain-name checker."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["punycode", "idna", "idn", "rfc3492", "rfc5891", "a-label", "domain-names", "linter"]
+dependencies = []
+
+[project.scripts]
+punycode-check = "punycode_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/punycode-check"
+Issues = "https://github.com/bde-labs/punycode-check/issues"
+
+[tool.setuptools]
+packages = ["punycode_check"]
